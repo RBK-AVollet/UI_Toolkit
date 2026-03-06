@@ -1,0 +1,21 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Template name="AudioTab" src="project://database/Assets/User%20Interfaces/AudioTab.uxml?fileID=9197481963319205126&amp;guid=ddbdd917f4f0cec458046fa923c45b03&amp;type=3#AudioTab"/>
+    <ui:Template name="SubtitlesTab" src="project://database/Assets/User%20Interfaces/SubtitlesTab.uxml?fileID=9197481963319205126&amp;guid=ba5e34f042d98e84399705f164f547f6&amp;type=3#SubtitlesTab"/>
+    <ui:Template name="VisibilityTab" src="project://database/Assets/User%20Interfaces/VisibilityTab.uxml?fileID=9197481963319205126&amp;guid=802a7c8e81420fe45b09d4ffccd87d2d&amp;type=3#VisibilityTab"/>
+    <Style src="project://database/Assets/User%20Interfaces/Style%20Sheets/SettingsTabView.uss?fileID=7433441132597879392&amp;guid=de5abf731789c584a9a9ecb0b24a6fbe&amp;type=3#SettingsTabView"/>
+    <Style src="project://database/Assets/User%20Interfaces/Style%20Sheets/TabViewBasicStyles.uss?fileID=7433441132597879392&amp;guid=1eccd664867aae24cacd57bb6cf0aa98&amp;type=3#TabViewBasicStyles"/>
+    <ui:VisualElement name="root" style="flex-grow: 1; flex-basis: auto; width: auto; height: auto; align-self: stretch; background-color: rgba(255, 255, 255, 0); align-content: auto; justify-content: center; align-items: stretch; flex-direction: column; opacity: 1;">
+        <ui:Label text="SETTINGS" name="Title" style="-unity-font-style: normal; -unity-font-definition: url(&quot;project://database/Assets/User%20Interfaces/Fonts/Oswald/static/Oswald-Bold.ttf?fileID=12800000&amp;guid=223b1dd95891d0e409bf5bbef03778f1&amp;type=3#Oswald-Bold&quot;); color: rgb(255, 255, 255); width: auto; -unity-text-align: upper-left; font-size: 80px; flex-grow: 0; padding-left: 15%; position: absolute; top: 8.7%; left: 2.25%;"/>
+        <ui:TabView style="opacity: 1; visibility: visible; display: flex; align-self: center; width: 70%; height: 80%; flex-grow: 0; flex-direction: column;">
+            <ui:Tab label="Audio" name="audio-tab">
+                <ui:Instance template="AudioTab" name="" style="flex-grow: 0; width: 100%; height: 100%; align-self: center; justify-content: flex-start; flex-direction: column-reverse; margin-top: 0%; margin-left: 0%; margin-bottom: 0%; margin-right: 0%; padding-right: 2%; padding-top: 2%; padding-left: 2%; padding-bottom: 2%;"/>
+            </ui:Tab>
+            <ui:Tab label="Visibility" name="visibility-tab">
+                <ui:Instance template="VisibilityTab" style="width: 100%; height: 100%; padding-top: 2%; padding-left: 2%; padding-bottom: 2%; padding-right: 2%;"/>
+            </ui:Tab>
+            <ui:Tab label="Subtitles" name="subtitles-tab">
+                <ui:Instance template="SubtitlesTab" style="width: 100%; height: 100%; padding-top: 2%; padding-left: 2%; padding-bottom: 2%; padding-right: 2%;"/>
+            </ui:Tab>
+        </ui:TabView>
+    </ui:VisualElement>
+</ui:UXML>

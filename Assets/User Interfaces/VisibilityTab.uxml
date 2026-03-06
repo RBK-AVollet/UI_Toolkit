@@ -1,0 +1,7 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/User%20Interfaces/Style%20Sheets/SettingsTabView.uss?fileID=7433441132597879392&amp;guid=de5abf731789c584a9a9ecb0b24a6fbe&amp;type=3#SettingsTabView"/>
+    <Style src="project://database/Assets/User%20Interfaces/Style%20Sheets/TabViewBasicStyles.uss?fileID=7433441132597879392&amp;guid=1eccd664867aae24cacd57bb6cf0aa98&amp;type=3#TabViewBasicStyles"/>
+    <ui:VisualElement name="tab-root" style="flex-grow: 1; align-items: stretch; justify-content: flex-start; align-self: stretch; align-content: center;">
+        <ui:Slider label="Background Alpha" value="1" high-value="1" show-input-field="false" fill="true" inverted="false" name="bg-alpha-slider" class="textSize" style="flex-direction: row; align-items: center; justify-content: center; align-self: stretch;"/>
+    </ui:VisualElement>
+</ui:UXML>

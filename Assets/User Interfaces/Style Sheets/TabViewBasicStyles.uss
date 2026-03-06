@@ -1,0 +1,63 @@
+:root {
+    font-size: 45px;
+    -unity-font-definition: url("project://database/Assets/User%20Interfaces/Fonts/Nunito/static/Nunito-Regular.ttf?fileID=12800000&guid=ff8d285ea62bb0a4588c8ea7f5866aaa&type=3#Nunito-Regular");
+}
+
+.unity-tab-view {
+    width: 100%;
+    height: 100%;
+    flex-grow: 1;
+    -unity-text-align: upper-left;
+}
+
+.unity-tab-view__header-container {
+    height: 77%;
+    -unity-font-definition: url("project://database/Assets/User%20Interfaces/Fonts/Oswald/static/Oswald-Regular.ttf?fileID=12800000&guid=24f8a5d9956296743a4ca114c834e254&type=3#Oswald-Regular");
+    -unity-text-align: upper-left;
+    font-size: 40px;
+    margin-left: 0;
+    margin-right: 0;
+    width: auto;
+}
+
+.unity-tab__header-label {
+    -unity-text-align: middle-left;
+    margin-right: 20px;
+    margin-left: 20px;
+    padding-top: 0;
+    margin-top: 7%;
+    margin-bottom: 20%;
+}
+
+.unity-tab-view__content-container {
+    flex-grow: 1;
+    padding: 5px;
+    flex-basis: 80%;
+    align-items: center;
+    top: -20px;
+}
+
+.unity-tab {
+    padding: 5px;
+    height: 100%;
+    width: 100%;
+    flex-grow: 1;
+    -unity-text-align: upper-left;
+}
+
+.unity-tab__content-container {
+    flex-grow: 1;
+    background-color: rgb(255, 255, 255);
+    align-items: center;
+}
+
+.template-settings {
+    flex-grow: 1;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    padding: 8%;
+    justify-content: center;
+}
+
+
